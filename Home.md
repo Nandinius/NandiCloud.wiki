@@ -12,3 +12,9 @@ and a ServerGroup through this:
 `addserver <name(String)> <ram(int)> <onlineAmount(int) [only 0/1 when static true] <static(boolean)>`
 
 _**static**_ = if the server should be a template and reset after stopping, static should be false.
+_**ram**_ = how much ram each server of this Group should have.
+
+### Example
+`addproxy 2 500`
+
+`addserver Lobby 512 3 false`
